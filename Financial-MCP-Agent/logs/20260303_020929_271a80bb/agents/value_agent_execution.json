@@ -1,0 +1,33 @@
+{
+  "agent_name": "value_agent",
+  "start_time": "2026-03-03T02:10:59.300480",
+  "start_timestamp": 1772521859.3004804,
+  "input_data": {
+    "user_query": "\"帮我看看茅台(600519)这只股票值得投资吗\"",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-03-03T02:12:13.909000",
+  "end_timestamp": 1772521933.9090004,
+  "execution_time_seconds": 74.60852003097534,
+  "output_data": {
+    "value_analysis_length": 238,
+    "analysis_preview": "在尝试获取茅台（股票代码：sh.600519）的详细财务数据和估值指标时遇到了困难，多个工具返回了空结果集。这可能是由于数据更新延迟或其他技术问题导致的。\n\n由于无法获取最新的财务数据和估值指标，以下是一些建议步骤：\n\n1. **检查数据源**：确保数据源的更新频率和可用性。\n2. **使用其他数据平台**：尝试使用其他金融数据平台获取相关信息。\n3. **手动分析**：如果可能，手动收集财务报表和市场数据进行分析。\n\n如果您有其他特定的请求或需要进一步的帮助，请告诉我！",
+    "llm_execution_time": 72.4142575263977,
+    "total_execution_time": 74.60852003097534
+  },
+  "success": true,
+  "error": null
+}

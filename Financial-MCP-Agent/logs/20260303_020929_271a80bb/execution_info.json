@@ -1,0 +1,14 @@
+{
+  "execution_id": "20260303_020929_271a80bb",
+  "start_time": "2026-03-03T02:09:29.909940",
+  "start_timestamp": 1772521769.9099407,
+  "environment": {
+    "python_version": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+    "working_directory": "D:\\BaiduNetdiskDownload\\居丽叶简历项目3：股票投资顾问Agent\\Finance\\Financial-MCP-Agent",
+    "environment_variables": {
+      "OPENAI_COMPATIBLE_MODEL": "gpt-4o",
+      "OPENAI_COMPATIBLE_BASE_URL": "https://api.openai.com/v1",
+      "OPENAI_COMPATIBLE_API_KEY": "***"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "agent_name": "fundamental_agent",
+  "start_time": "2026-03-03T02:10:58.966914",
+  "start_timestamp": 1772521858.9669147,
+  "input_data": {
+    "user_query": "\"帮我看看茅台(600519)这只股票值得投资吗\"",
+    "stock_code": "sh.600519",
+    "company_name": "茅台",
+    "input_data_keys": [
+      "query",
+      "current_date",
+      "current_date_cn",
+      "current_time",
+      "current_weekday_cn",
+      "current_time_info",
+      "analysis_timestamp",
+      "company_name",
+      "stock_code"
+    ]
+  },
+  "status": "completed",
+  "end_time": "2026-03-03T02:11:23.391495",
+  "end_timestamp": 1772521883.3914952,
+  "execution_time_seconds": 24.41837239265442,
+  "output_data": {
+    "fundamental_analysis_length": 436,
+    "analysis_preview": "在尝试获取茅台（股票代码：sh.600519）的基本面数据时，遇到了一些问题。以下是具体情况：\n\n1. **公司基本信息和行业背景**：由于用户未登录，无法获取公司基本信息。\n2. **最新财务报表数据**：\n   - 资产负债表：未找到2025年第四季度的数据。\n   - 利润表：由于用户未登录，无法获取盈利能力数据。\n   - 现金流量表：未找到2025年第四季度的数据。\n3. **盈利能力指标**：由于用户未登录，无法获取相关数据。\n4. **成长能力指标**：未找到2025年第四季度的数据。\n5. **运营效率指标**：未找到2025年第四季度的数据。\n6. **偿债能力指标**：未找到2025年第四季度的数据。\n7. **历史分红情况**：无法格式化数据为Markdown表格，可能是由于数据获取失败。\n\n由于以上问题，无法提供完整的基本面分析。建议检查登录状态或数据源的可用性。如果有其他特定的分析需求或数据请求，请告知，我将尝试其他方法获取相关信息。",
+    "llm_execution_time": 21.91502285003662,
+    "total_execution_time": 24.41837239265442
+  },
+  "success": true,
+  "error": null
+}

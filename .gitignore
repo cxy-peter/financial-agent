@@ -1,0 +1,16 @@
+﻿# secrets
+.env
+.env.*
+!.env.example
+
+# mac
+.DS_Store
+
+# logs / artifacts (建议别传)
+Financial-MCP-Agent/logs/
+**/logs/
+
+# python
+.venv/
+__pycache__/
+*.pyc
